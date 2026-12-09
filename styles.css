@@ -46,9 +46,11 @@ body.cursor-hover .cursor-ring { width: 54px; height: 54px; background: rgba(183
 .nav-contact { padding: 11px 15px; border: 1px solid #536057; color: var(--mint); }
 .nav-contact span { margin-left: 10px; }
 .menu-toggle { display: none; }
-.hero { position: relative; min-height: 740px; height: 100svh; max-height: 1100px; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 110px var(--gutter) 90px; background: var(--night); color: #f4f3ec; isolation: isolate; }
-.hero-grid { position: absolute; z-index: -2; inset: 0; opacity: .21; background-image: linear-gradient(rgba(196,216,197,.11) 1px, transparent 1px), linear-gradient(90deg, rgba(196,216,197,.11) 1px, transparent 1px); background-size: 74px 74px; mask-image: linear-gradient(90deg, black, transparent 86%); }
-.hero-glow { position: absolute; z-index: -1; width: 70vw; height: 70vw; max-width: 900px; max-height: 900px; right: -14vw; top: 5%; border-radius: 50%; background: radial-gradient(circle, rgba(61,124,94,.22), rgba(31,59,46,.13) 37%, transparent 70%); pointer-events: none; }
+.hero { position: relative; min-height: 740px; height: 100svh; max-height: 1100px; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 110px var(--gutter) 90px; background: var(--night) url("assets/hero-poster.jpg") center 48% / cover no-repeat; color: #f4f3ec; isolation: isolate; }
+.hero-video { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 48%; opacity: .78; pointer-events: none; animation: hero-video-reveal 1.2s ease-out both; }
+.hero-video-shade { position: absolute; z-index: -2; inset: 0; background: linear-gradient(90deg, rgba(8, 13, 11, .68), rgba(8, 13, 11, .43) 54%, rgba(8, 13, 11, .34)), linear-gradient(0deg, rgba(8, 13, 11, .35), transparent 35%, rgba(8, 13, 11, .2)); pointer-events: none; }
+.hero-grid { position: absolute; z-index: -1; inset: 0; opacity: .21; background-image: linear-gradient(rgba(196,216,197,.11) 1px, transparent 1px), linear-gradient(90deg, rgba(196,216,197,.11) 1px, transparent 1px); background-size: 74px 74px; mask-image: linear-gradient(90deg, black, transparent 86%); pointer-events: none; }
+.hero-glow { position: absolute; z-index: 0; width: 70vw; height: 70vw; max-width: 900px; max-height: 900px; right: -14vw; top: 5%; border-radius: 50%; background: radial-gradient(circle, rgba(61,124,94,.22), rgba(31,59,46,.13) 37%, transparent 70%); pointer-events: none; }
 .hero-copy { position: relative; z-index: 2; min-width: 0; padding-top: 8px; max-width: 680px; }
 .hero-eyebrow { color: #9fa99f; display: flex; align-items: center; gap: 10px; }
 .status-pip { display: inline-block; flex: 0 0 auto; width: 7px; height: 7px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 12px rgba(183,238,120,.65); }
@@ -67,7 +69,7 @@ body.cursor-hover .cursor-ring { width: 54px; height: 54px; background: rgba(183
 .button-primary span { font-size: 16px; }
 .button-quiet { color: #c5cdc5; border-color: #3d4841; }
 .button-quiet:hover { border-color: var(--mint); color: var(--mint); }
-.hero-art { position: absolute; top: 10%; right: 4%; width: min(57vw, 760px); height: 78%; min-height: 430px; }
+.hero-art { position: absolute; z-index: 1; top: 10%; right: 4%; width: min(57vw, 760px); height: 78%; min-height: 430px; }
 #scene-canvas { width: 100%; height: 100%; display: block; outline: none; }
 .orbit-label { position: absolute; z-index: 1; color: #96a197; font-size: 9px; }
 .orbit-label-top { top: 20%; right: 8%; }
@@ -190,6 +192,7 @@ body.cursor-hover .cursor-ring { width: 54px; height: 54px; background: rgba(183
 .reveal-ready .is-visible { opacity: 1; transform: translateY(0); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
 
 @keyframes load-line { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes hero-video-reveal { from { opacity: 0; } to { opacity: .78; } }
 @media (min-width: 1500px) { .hero { padding-left: max(var(--gutter), calc((100vw - 1360px) / 2)); padding-right: max(var(--gutter), calc((100vw - 1360px) / 2)); } }
 @media (max-width: 800px) {
   .site-header { height: 73px; }
@@ -276,5 +279,6 @@ body.cursor-hover .cursor-ring { width: 54px; height: 54px; background: rgba(183
 @media (hover: none), (pointer: coarse) { .cursor-dot, .cursor-ring { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .hero-video { display: none; }
   .reveal-ready .reveal { opacity: 1; transform: none; }
 }

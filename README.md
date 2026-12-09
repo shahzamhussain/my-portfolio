@@ -23,6 +23,8 @@ Three.js and GSAP are loaded from jsDelivr, and the typefaces are loaded from Go
 
 The 3D mechanical core is built from Three.js primitives, so no external model is required. Blender is not required to run this version. A custom GLB/GLTF model can be added later if a supplied asset better represents the work.
 
+The hero background uses a 720p MP4 and poster image from [Pexels](https://www.pexels.com/video/vibrant-lights-on-the-building-facade-7628839/) by ArtHouse Studio, under the [Pexels License](https://www.pexels.com/license/).
+
 ## Content accuracy
 
 Education, employers, dates, languages, and capabilities are taken from the supplied CV. The current FDE course at Adversity is included as stated in the project brief; its details were not supplied. Project samples, GitHub, and LinkedIn were not provided, so the project area is an explicit placeholder and those profile links are not fabricated. CNIC, passport number, date of birth, and street address are omitted from this public portfolio. The CV's experience dates and wording are otherwise retained; review them before publishing if they need correction.
