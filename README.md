@@ -20,10 +20,11 @@ Three.js and GSAP are loaded from jsDelivr, and the typefaces are loaded from Go
 - `styles.css` — responsive layout, visual system, motion, and reduced-motion handling.
 - `app.js` — menu, scroll indicator, cursor, scroll reveals, form validation, and procedural Three.js scene.
 - `serve.ps1` — small local static-file server for Windows PowerShell.
+- `assets/background-particles.mp4` and `assets/background-poster.jpg` — site-wide background video and fallback image.
 
 The 3D mechanical core is built from Three.js primitives, so no external model is required. Blender is not required to run this version. A custom GLB/GLTF model can be added later if a supplied asset better represents the work.
 
-The hero background uses a 720p MP4 and poster image from [Pexels](https://www.pexels.com/video/vibrant-lights-on-the-building-facade-7628839/) by ArtHouse Studio, under the [Pexels License](https://www.pexels.com/license/).
+The site-wide video background uses a 720p MP4 and poster image from [Pexels](https://www.pexels.com/video/purple-dots-in-darkness-12920706/) by Crazy Motions, under the [Pexels License](https://www.pexels.com/license/).
 
 ## Content accuracy
 

@@ -22,6 +22,10 @@
     <script type="module" src="app.js"></script>
   </head>
   <body>
+    <video class="site-background-video" autoplay muted loop playsinline preload="metadata" poster="assets/background-poster.jpg" aria-hidden="true" tabindex="-1">
+      <source src="assets/background-particles.mp4" type="video/mp4" />
+    </video>
+    <div class="site-background-shade" aria-hidden="true"></div>
     <div class="loader" aria-hidden="true"><span class="loader-mark">SH</span><span class="loader-line"><i></i></span><span class="loader-caption">SYSTEMS INITIALIZING</span></div>
     <div class="scroll-progress" aria-hidden="true"></div>
     <div class="cursor-dot" aria-hidden="true"></div>
@@ -38,10 +42,6 @@
 
     <main>
       <section class="hero" id="home" aria-labelledby="hero-title">
-        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true" tabindex="-1">
-          <source src="assets/hero-building.mp4" type="video/mp4" />
-        </video>
-        <div class="hero-video-shade" aria-hidden="true"></div>
         <div class="hero-grid" aria-hidden="true"></div>
         <div class="hero-glow" aria-hidden="true"></div>
         <div class="hero-copy">
